@@ -1,4 +1,4 @@
-Overcoded is a top down(75degree angle?) 3D puzzle game where the players work to create features for a game by creating assets(Art, code, etc.) and combining them in the requested order, which are assessed.
+Overcoded is a top down 2.5D puzzle game where the players work to create features for a game by creating assets(Art, code, etc.) and combining them in the requested order, which are assessed.
 
 The players will receive feature requests(such as: code, code, art). They will then have to take raw assets, process them and then put them together. The feature is then taken off-screen to be tested, and scored.
 
